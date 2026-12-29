@@ -1,0 +1,14 @@
+{
+  "name": "cognevance_cicd",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "build": "node --check src/app.js && node --check src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
